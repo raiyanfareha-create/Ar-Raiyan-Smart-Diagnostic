@@ -3,36 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ar Raiyan Smart Diagnostic | Trust & Precision</title>
+    <title>Ar Raiyan Smart Diagnostic | AI & Innovation</title>
     
     <link rel="icon" type="image/png" href="1000001216.png">
     
     <style>
-        /* ১. গ্লোবাল ডিজাইন সেটিংস */
+        /* ১. গ্লোবাল ডিজাইন ও মার্বেল থিম */
         * { box-sizing: border-box; margin: 0; padding: 0; }
         
         body { 
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f9f9f9;
-            /* মার্বেল টেক্সচার ব্যাকগ্রাউন্ড */
+            background-color: #f8f9fa;
+            /* আপনার পছন্দের মার্বেল টেক্সচার */
             background-image: url('https://www.transparenttextures.com/patterns/white-marble.png'); 
             color: #333; 
             line-height: 1.6;
         }
 
-        /* ২. হেডার এবং প্রিমিয়াম গোল্ডেন থিম */
+        /* ২. প্রিমিয়াম গোল্ডেন ও নেভি ব্লু হেডার */
         header {
             background: linear-gradient(135deg, #004a99, #002d5f);
             color: white;
             padding: 60px 20px;
             text-align: center;
-            border-bottom: 6px solid #b8860b; /* গোল্ডেন ফিনিশ */
+            border-bottom: 6px solid #b8860b;
             box-shadow: 0 4px 20px rgba(0,0,0,0.3);
         }
 
         .main-logo {
-            height: 150px;
-            width: auto;
+            height: 140px;
             border-radius: 15px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.5);
             margin-bottom: 25px;
@@ -41,105 +40,68 @@
             border: 2px solid #ffd700;
         }
 
-        header h1 {
-            font-size: 32px;
-            color: #ffd700;
-            text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
-            margin-bottom: 10px;
-        }
+        header h1 { font-size: 32px; color: #ffd700; text-shadow: 2px 2px 5px rgba(0,0,0,0.4); }
+        header p { font-size: 14px; letter-spacing: 4px; color: #ccc; text-transform: uppercase; margin-top: 10px; }
 
-        header p {
-            font-size: 14px;
-            letter-spacing: 4px;
-            color: #eee;
-            text-transform: uppercase;
-        }
-
-        /* ৩. সার্ভিস কার্ড ডিজাইন */
-        .service-section {
-            padding: 60px 10%;
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            flex-wrap: wrap;
-        }
-
-        .card {
-            background: rgba(255, 255, 255, 0.9);
-            padding: 30px;
-            width: 320px;
-            border-radius: 20px;
-            text-align: center;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-            border-top: 5px solid #b8860b;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
-        }
-
-        .card h3 { color: #004a99; margin-bottom: 15px; }
-
-        /* ৪. অটোমেটেড বুকিং ফর্ম */
-        .booking-container {
-            max-width: 550px;
+        /* ৩. AI অটোমেশন চ্যাট বক্স (নতুন ফিচার) */
+        .ai-container {
+            max-width: 600px;
             margin: 40px auto;
             background: white;
-            padding: 40px;
+            padding: 25px;
             border-radius: 25px;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
-            border: 1px solid #eee;
+            border: 2px solid #b8860b;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
         }
 
-        .booking-container h2 {
-            text-align: center;
-            color: #004a99;
-            margin-bottom: 30px;
-        }
-
-        input, select, button {
-            width: 100%;
+        .chat-screen {
+            height: 250px;
+            overflow-y: auto;
+            border: 1px solid #f0f0f0;
             padding: 15px;
-            margin: 12px 0;
-            border-radius: 12px;
-            border: 1px solid #ddd;
-            font-size: 16px;
-            outline: none;
+            margin-bottom: 15px;
+            border-radius: 15px;
+            background: #fdfdfd;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
         }
 
-        input:focus, select:focus { border-color: #b8860b; box-shadow: 0 0 8px rgba(184,134,11,0.2); }
+        .ai-reply { background: #e7f3ff; color: #004a99; padding: 12px; border-radius: 15px 15px 15px 0px; align-self: flex-start; max-width: 85%; font-size: 14px; box-shadow: 2px 2px 5px rgba(0,0,0,0.05); }
+        .user-query { background: #fff4d1; color: #966d09; padding: 12px; border-radius: 15px 15px 0px 15px; align-self: flex-end; max-width: 85%; font-size: 14px; font-weight: bold; }
 
-        button {
+        /* ৪. সার্ভিস কার্ডস */
+        .services-grid { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; padding: 20px 10%; }
+        .service-card { background: white; padding: 25px; width: 280px; border-radius: 20px; text-align: center; border-top: 5px solid #b8860b; box-shadow: 0 8px 20px rgba(0,0,0,0.05); transition: 0.3s; }
+        .service-card:hover { transform: translateY(-10px); }
+
+        /* ৫. বুকিং ফরম ও বাটন */
+        .booking-section { max-width: 600px; margin: 40px auto; background: white; padding: 40px; border-radius: 25px; box-shadow: 0 20px 50px rgba(0,0,0,0.1); }
+        input, select, button { width: 100%; padding: 15px; margin: 12px 0; border-radius: 12px; border: 1px solid #ddd; font-size: 16px; outline: none; }
+        
+        .btn-gold {
             background: linear-gradient(to right, #b8860b, #966d09);
-            color: white;
-            border: none;
-            font-weight: bold;
-            font-size: 18px;
-            cursor: pointer;
-            transition: 0.3s;
-            margin-top: 20px;
-            box-shadow: 0 5px 15px rgba(184, 134, 11, 0.4);
+            color: white; border: none; font-weight: bold; cursor: pointer;
+            transition: 0.3s; box-shadow: 0 5px 15px rgba(184, 134, 11, 0.4);
+        }
+        .btn-gold:hover { transform: scale(1.02); filter: brightness(1.1); }
+
+        /* ৬. ফ্লোটিং হোয়াটসঅ্যাপ বাটন */
+        .wa-float {
+            position: fixed; width: 65px; height: 65px; bottom: 25px; right: 25px;
+            background-color: #25d366; color: white; border-radius: 50%;
+            text-align: center; font-size: 35px; box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            z-index: 1000; display: flex; align-items: center; justify-content: center;
+            text-decoration: none;
         }
 
-        button:hover { transform: scale(1.03); filter: brightness(1.1); }
+        footer { background: #111; color: #666; padding: 50px 20px; text-align: center; margin-top: 60px; border-top: 4px solid #b8860b; }
+        .brand-footer { color: #ffd700; font-weight: bold; font-size: 18px; margin-bottom: 10px; }
 
-        /* ৫. ফুটার */
-        footer {
-            background: #111;
-            color: #777;
-            padding: 50px 20px;
-            text-align: center;
-            margin-top: 60px;
-        }
-
-        .footer-logo { color: #ffd700; font-weight: bold; font-size: 18px; }
-
-        /* মোবাইল স্ক্রিনের জন্য অ্যাডজাস্টমেন্ট */
+        /* মোবাইল অপ্টিমাইজেশন */
         @media (max-width: 600px) {
             header h1 { font-size: 24px; }
-            .main-logo { height: 120px; }
+            .main-logo { height: 110px; }
         }
     </style>
 </head>
@@ -151,62 +113,94 @@
         <p>Trust | Precision | Innovation</p>
     </header>
 
-    <section class="service-section">
-        <div class="card">
-            <h3>স্মার্ট প্যাথলজি</h3>
-            <p>আপনার রক্ত ও অন্যান্য পরীক্ষার রিপোর্ট সরাসরি হোয়াটসঅ্যাপে পাঠিয়ে দেওয়া হয়।</p>
+    <section class="ai-container">
+        <h3 style="text-align: center; color: #004a99; margin-bottom: 15px;">🤖 AI অটোমেশন অ্যাসিস্ট্যান্ট</h3>
+        <div class="chat-screen" id="chatDisplay">
+            <div class="ai-reply">আসসালামু আলাইকুম! আমি Ar Raiyan AI। রিপোর্ট, টেস্টের সময় বা খরচ সম্পর্কে আপনার কি কোনো প্রশ্ন আছে? নিচে লিখে পাঠান।</div>
         </div>
-        <div class="card">
-            <h3>ডিজিটাল এক্স-রে</h3>
-            <p>আধুনিক AI ভিত্তিক প্রযুক্তির মাধ্যমে নিখুঁত ইমেজিং সেবা প্রদান করা হয়।</p>
-        </div>
-        <div class="card">
-            <h3>অটোমেটেড রিপোর্ট</h3>
-            <p>আপনার সকল রিপোর্ট অনলাইনে সংরক্ষিত থাকে, যা যেকোনো সময় ডাউনলোডযোগ্য।</p>
+        <div style="display: flex; gap: 10px;">
+            <input type="text" id="aiQuery" placeholder="এখানে প্রশ্ন লিখুন..." style="margin: 0;">
+            <button onclick="handleAI()" class="btn-gold" style="width: 90px; margin: 0; padding: 0;">পাঠান</button>
         </div>
     </section>
 
-    <div class="booking-container">
-        <h2>অ্যাপয়েন্টমেন্ট বুকিং</h2>
-        <form id="appointmentForm">
-            <input type="text" id="name" placeholder="রোগীর পূর্ণ নাম" required>
-            <input type="tel" id="mobile" placeholder="মোবাইল নম্বর" required>
-            <select id="test" required>
-                <option value="">কোন পরীক্ষাটি করতে চান?</option>
-                <option value="Pathology">Pathology (রক্ত/ইউরিন)</option>
-                <option value="Digital X-Ray">Digital X-Ray</option>
-                <option value="ECG">ECG / হার্ট টেস্ট</option>
-                <option value="USG">Ultrasonography</option>
-            </select>
-            <input type="date" id="date" required>
-            <button type="button" onclick="confirmBooking()">বুকিং কনফার্ম করুন</button>
-        </form>
+    <section class="services-grid">
+        <div class="service-card"><h3>স্মার্ট প্যাথলজি</h3><p>সরাসরি হোয়াটসঅ্যাপে ডিজিটাল রিপোর্ট পাওয়ার সুবিধা।</p></div>
+        <div class="service-card"><h3>ডিজিটাল এক্স-রে</h3><p>আধুনিক AI ইমেজিং প্রযুক্তির নিখুঁত পরীক্ষা।</p></div>
+    </section>
+
+    <div class="booking-section">
+        <h2 style="text-align: center; color: #004a99; margin-bottom: 25px;">টেস্ট বুকিং ফর্ম</h2>
+        <input type="text" id="name" placeholder="রোগীর নাম" required>
+        <input type="tel" id="phone" placeholder="মোবাইল নম্বর" required>
+        <select id="test">
+            <option value="">কোন টেস্ট করতে চান?</option>
+            <option value="Pathology">Pathology</option>
+            <option value="X-Ray">Digital X-Ray</option>
+            <option value="ECG">ECG</option>
+            <option value="USG">Ultrasonography</option>
+        </select>
+        <button class="btn-gold" onclick="sendBooking()">বুকিং কনফার্ম করুন</button>
     </div>
 
+    <a href="https://wa.me/8801704100288?text=Hello Ar Raiyan! I need some information." class="wa-float" target="_blank">
+        <span style="font-size: 35px;">💬</span>
+    </a>
+
     <footer>
-        <p class="footer-logo">Ar Raiyan Ecosystem</p>
+        <p class="brand-footer">Ar Raiyan Ecosystem</p>
         <p>&copy; 2026 Ar Raiyan Smart Diagnostic - সর্বস্বত্ব সংরক্ষিত।</p>
-        <p style="font-size: 11px; margin-top: 15px; opacity: 0.5;">Design & Automation by Ar Raiyan Team</p>
+        <p style="font-size: 11px; margin-top: 20px; opacity: 0.4;">Technology & Automation by Ar Raiyan Founders</p>
     </footer>
 
     <script>
-        function confirmBooking() {
-            const name = document.getElementById('name').value;
-            const mobile = document.getElementById('mobile').value;
-            const test = document.getElementById('test').value;
-            const date = document.getElementById('date').value;
-            const myNumber = "01704100288"; // আপনার আপডেট করা ফোন নম্বর
+        // AI চ্যাটবট লজিক
+        function handleAI() {
+            const input = document.getElementById('aiQuery').value.trim().toLowerCase();
+            const display = document.getElementById('chatDisplay');
+            if (!input) return;
 
-            if (!name || !mobile || !test || !date) {
-                alert("দয়া করে সব তথ্য পূরণ করুন!");
+            // ইউজারের প্রশ্ন দেখানো
+            display.innerHTML += `<div class="user-query">${input}</div>`;
+            
+            let reply = "দুঃখিত, আপনার প্রশ্নটি বুঝতে পারিনি। বিস্তারিত জানতে আমাদের হোয়াটসঅ্যাপে (01704100288) সরাসরি মেসেজ দিন।";
+
+            // স্মার্ট অটোমেটেড উত্তর
+            if (input.includes("রিপোর্ট") || input.includes("report")) {
+                reply = "আমাদের সব রিপোর্ট ৩-৬ ঘণ্টার মধ্যে তৈরি হয় এবং আপনার হোয়াটসঅ্যাপে অটোমেটিক চলে যাবে।";
+            } else if (input.includes("সময়") || input.includes("খোলা") || input.includes("time")) {
+                reply = "আমরা প্রতিদিন সকাল ৮টা থেকে রাত ১০টা পর্যন্ত আপনাদের সেবায় নিয়োজিত আছি।";
+            } else if (input.includes("খরচ") || input.includes("টাকা") || input.includes("দাম")) {
+                reply = "টেস্টভেদে খরচ আলাদা হয়। সঠিক রেট জানতে দয়া করে টেস্টের নামটি লিখে আমাদের হোয়াটসঅ্যাপ করুন।";
+            } else if (input.includes("ঠিকানা") || input.includes("লোকেশন") || input.includes("location")) {
+                reply = "আমাদের স্মার্ট ডায়াগনস্টিক সেন্টারটি মেহেরপুরে অবস্থিত। সঠিক গুগল ম্যাপ লোকেশন পেতে হোয়াটসঅ্যাপে নক দিন।";
+            } else if (input.includes("হ্যালো") || input.includes("hi") || input.includes("hello")) {
+                reply = "হ্যালো! আমি Ar Raiyan AI অ্যাসিস্ট্যান্ট। আজ আপনাকে কীভাবে সাহায্য করতে পারি?";
+            }
+
+            // AI এর উত্তর দেখানো
+            setTimeout(() => {
+                display.innerHTML += `<div class="ai-reply"><b>AI:</b> ${reply}</div>`;
+                display.scrollTop = display.scrollHeight;
+            }, 600);
+
+            document.getElementById('aiQuery').value = "";
+        }
+
+        // বুকিং অটোমেশন লজিক
+        function sendBooking() {
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const test = document.getElementById('test').value;
+            const myNum = "8801704100288";
+
+            if(!name || !phone) {
+                alert("দয়া করে রোগীর নাম এবং মোবাইল নম্বর দিন!");
                 return;
             }
 
-            // হোয়াটসঅ্যাপে পাঠানোর মেসেজ ফরম্যাট
-            const message = `হ্যালো Ar Raiyan Smart Diagnostic,%0A%0Aআমি একটি টেস্ট বুক করতে চাই।%0A%0Aরোগীর নাম: ${name}%0Aমোবাইল: ${mobile}%0Aটেস্টের ধরণ: ${test}%0Aতারিখ: ${date}%0A%0Aধন্যবাদ!`;
-
-            const waUrl = `https://wa.me/${myNumber}?text=${message}`;
-            window.open(waUrl, '_blank');
+            const msg = `নতুন স্মার্ট বুকিং রিকোয়েস্ট:%0A----------------------%0Aনাম: ${name}%0Aমোবাইল: ${phone}%0Aটেস্ট: ${test}%0A%0AAr Raiyan Smart Diagnostic থেকে পাঠানো হয়েছে।`;
+            window.open(`https://wa.me/${myNum}?text=${msg}`, '_blank');
         }
     </script>
 
