@@ -1,1 +1,0 @@
-# Ar-Raiyan-Smart-Diagnostic
